@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sass / CodeKit build artifacts
+.sass-cache/
+*.css.map
+.codekit-cache/
+
+# Node (if a build tool is added later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Claude Code local settings
+.claude/settings.local.json
